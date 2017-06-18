@@ -1,3 +1,3 @@
 ## Welcome to the Exchangers wiki!
 
-This is currently being worked on, check back later!
+This is currently being worked on, check later!
