@@ -1,4 +1,4 @@
-[Items](https://github.com/Jacky1356400/Exchangers/wiki/Items)
+**Items**
 
 - [Vanilla Exchangers](https://github.com/Jacky1356400/Exchangers/wiki/Vanilla-Exchangers)
 
