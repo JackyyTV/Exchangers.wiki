@@ -1,6 +1,9 @@
 ## Mekanism Exchangers
 
-- Basic Exchanger
-- Advanced Exchanger
-- Elite Exchanger
-- Ultimate Exchanger
+- Tier 1
+    - Basic Exchanger
+- Tier 2
+    - Advanced Exchanger
+- Tier 3
+    - Elite Exchanger
+    - Ultimate Exchanger
