@@ -1,7 +1,10 @@
 ## Thermal Expansion Exchangers
 
-- Leadstone Exchanger
-- Hardened Exchanger
-- Reinforced Exchanger
-- Signalum Exchanger
-- Resonant Exchanger
+- Tier 1
+    - Leadstone Exchanger
+    - Hardened Exchanger
+- Tier 2
+    - Reinforced Exchanger
+- Tier 3
+    - Signalum Exchanger
+    - Resonant Exchanger
