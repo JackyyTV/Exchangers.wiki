@@ -1,8 +1,11 @@
 ## Ender IO Exchangers
 
-- Conductive Iron Exchanger
-- Pulsating Iron Exchanger
-- Electrical Steel Exchanger
-- Energetic Exchanger
-- Dark Steel Exchanger
-- Vibrant Exchanger
+- Tier 1
+    - Conductive Iron Exchanger
+    - Pulsating Iron Exchanger
+- Tier 2
+    - Electrical Steel Exchanger
+    - Energetic Exchanger
+- Tier 3
+    - Dark Steel Exchanger
+    - Vibrant Exchanger
